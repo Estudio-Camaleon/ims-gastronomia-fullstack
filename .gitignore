@@ -1,7 +1,2 @@
 .env
-dist
-build
-coverage
-*.log
-.vscode
 node_modules
